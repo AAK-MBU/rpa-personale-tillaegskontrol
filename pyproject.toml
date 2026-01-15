@@ -1,6 +1,6 @@
 [project]
-name = "process-template"
-version = "0.0.0"
+name = "rpa_personale_tillaegskontrol"
+version = "1.0.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
@@ -8,6 +8,7 @@ dependencies = [
     "automation-server-client @ git+https://github.com/odense-rpa/automation-server-client.git",
     "mbu-dev-shared-components>=3.0.0",
     "mbu-rpa-core",
+    "mbu_msoffice_integration>=1.0.1",
     "pillow",
     "ruff",
     "pandas",
